@@ -13,6 +13,7 @@
 | **[NusaTix](https://github.com/itsh4rry/nusatix)** | Tourism & event ticketing system with MIME-validated payment proof uploads, booking status tracking, and transactional quota deduction (`FOR UPDATE`). | `PHP` `MySQL` `JavaScript` `HTML/CSS` |
 | **[CSR Registration Portal](https://github.com/itsh4rry/csr-registration-portal)** | Responsive CSR program showcase and registration portal with anti-duplication checks and `LockService` concurrency-safe quota limits. | `JavaScript` `Bootstrap 5` `Google Apps Script` `Google Sheets` |
 | **[Library Management System](https://github.com/itsh4rry/library-management-java)** | Web-based library information system for book catalog, member records, and borrowing workflows following MVC + DAO architecture. | `Java` `Jakarta Servlet` `JSP` `MySQL` |
+| **[Harry Tech Blog ↗](https://harryputracom.wordpress.com/)** | Live technical blog exploring Linux distributions, DNS architecture, system & network security, and Python programming with custom visual diagrams. | `WordPress` `Linux` `Networking` `Security` `Python` |
 
 ---
 
