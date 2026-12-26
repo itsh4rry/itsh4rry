@@ -8,6 +8,7 @@
 
 | Project | Description | Tech Stack |
 | --- | --- | --- |
+| **[LensaAlam](https://github.com/itsh4rry/cinematic-creator-web)** ([Live ↗](https://itsh4rry.github.io/cinematic-creator-web/)) | Cinematic dark editorial wildlife documentary & creator hub featuring WebGL living critters, procedural Canvas 2D nature backdrop, Web Audio ambient soundscape, 3D video shelves, and scroll-linked depth strata. | `HTML5` `CSS3` `JavaScript` `WebGL` `Canvas 2D` `Web Audio` |
 | **[Lensa.in](https://github.com/itsh4rry/lensain-web)** | Eyewear e-commerce platform with a Simple Additive Weighting (SAW) recommendation engine, Virtual Try-On Studio, BCrypt auth, and admin management. | `Java 17` `Jakarta Servlet` `JSP` `Maven` `MySQL` `Docker` |
 | **[The Pentique](https://github.com/itsh4rry/the-pentique)** | Full-featured e-commerce platform with built-in POS cashier, Chart.js analytics, CSRF/PDO security, ERD, and system flowcharts. | `PHP` `PDO` `MySQL` `Bootstrap 5` `Chart.js` |
 | **[NusaTix](https://github.com/itsh4rry/nusatix)** | Tourism & event ticketing system with MIME-validated payment proof uploads, booking status tracking, and transactional quota deduction (`FOR UPDATE`). | `PHP` `MySQL` `JavaScript` `HTML/CSS` |
